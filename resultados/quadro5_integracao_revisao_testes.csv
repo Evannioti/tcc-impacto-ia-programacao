@@ -1,0 +1,12 @@
+Agente,Linguagem,PRs fechados,Integrados (%),Com revisão humana (%),Com arquivo identificado como teste (%)
+Claude Code,Java,2938,82.6,45.5,53.9
+GitHub Copilot,Java,4207,66.5,46.1,43.9
+OpenAI Codex,Java,2366,86.7,6.4,40.3
+Cursor,Java,263,36.1,19.3,28.7
+Google Jules,Java,196,76.0,12.7,44.2
+Claude Code,JavaScript,5142,76.0,26.5,34.1
+GitHub Copilot,JavaScript,3090,66.1,35.0,32.0
+OpenAI Codex,JavaScript,2285,81.3,17.3,38.6
+Cursor,JavaScript,419,64.2,33.6,41.4
+Devin,JavaScript,299,56.9,53.2,20.1
+Google Jules,JavaScript,139,74.8,26.4,8.8

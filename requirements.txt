@@ -1,0 +1,7 @@
+# versões usadas na verificação de 06/12/2026 (Python 3.12)
+pandas==3.1.2
+pyarrow==26.0.1
+scipy==1.18.1
+matplotlib==3.11.2
+huggingface_hub==2.4.0
+fsspec==2026.9.0
