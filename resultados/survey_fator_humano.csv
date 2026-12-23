@@ -1,0 +1,18 @@
+Pergunta,Resposta,n,Respondentes,%,margem (p.p.)
+AIHuman,When I don’t trust AI’s answers,17302,22725,76.1,0.6
+AIHuman,When I have ethical or security concerns about code,14066,22725,61.9,0.6
+AIHuman,When I want to fully understand something,13864,22725,61.0,0.6
+AIHuman,When I want to learn best practices,13197,22725,58.1,0.6
+AIHuman,When I’m stuck and can’t explain the problem,12369,22725,54.4,0.6
+AIHuman,When I need help fixing complex or unfamiliar code,11437,22725,50.3,0.7
+AIHuman,When I want to compare different solutions,10033,22725,44.1,0.6
+AIHuman,When I need quick help troubleshooting,6309,22725,27.8,0.6
+AIHuman,Other (please specify):,1372,22725,6.0,0.3
+AIHuman,I don’t think I’ll need help from people anymore,906,22725,4.0,0.3
+AIFrustration,"AI solutions that are almost right, but not quite",16549,24427,67.7,0.6
+AIFrustration,Debugging AI-generated code is more time-consuming,11308,24427,46.3,0.6
+AIFrustration,I don’t use AI tools regularly,5389,24427,22.1,0.5
+AIFrustration,I’ve become less confident in my own problem-solving,4693,24427,19.2,0.5
+AIFrustration,It’s hard to understand how or why the code works,3661,24427,15.0,0.4
+AIFrustration,Other (write in):,2941,24427,12.0,0.4
+AIFrustration,I haven’t encountered any problems,904,24427,3.7,0.2

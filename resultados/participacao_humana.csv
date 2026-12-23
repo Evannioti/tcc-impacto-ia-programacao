@@ -1,0 +1,4 @@
+Linguagem,PRs integrados,integrados por conta de usuário (%),integrados por automação (%),sem registro (%),"por usuário, sem revisão registrada (%)",integrador é o autor do PR (%),PRs revisados,revisados por outra pessoa (%),aprovação (%),pedido de mudança (%),fechados revisados,"integração, revisados (%)",fechados não revisados,"integração, não revisados (%)",fechados com pedido,"integração, com pedido de mudança (%)","integração, revisados sem pedido (%)",aprovado após pedido (%)
+Java,7524,99.0,0.6,0.4,57.3,51.9,3863,97.2,83.0,13.7,3551,91.1,6429,66.7,452,80.1,92.7,57.8
+JavaScript,8348,99.5,0.3,0.2,65.7,55.2,3513,88.7,74.0,13.7,3187,90.3,8187,66.8,411,76.6,92.4,53.5
+Total,15872,99.3,0.4,0.3,61.7,53.6,7376,93.2,78.7,13.7,6738,90.7,14616,66.8,863,78.4,92.5,55.8

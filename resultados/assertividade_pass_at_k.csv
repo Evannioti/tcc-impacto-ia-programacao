@@ -1,0 +1,9 @@
+Modelo,Linguagem,Problemas,n min,n max,Programas,pass@1 (%),ic1,pass@10 (%),ic10,Compila/interpreta (%),Nunca resolvidos (%),st_Exception,st_OK,st_SyntaxError,st_Timeout,st_AssertionError,st_ReferenceError
+Codex (code-davinci-002),Java,156,200,200,31200,40.1,6.7,57.4,7.2,92.7,28.8,16332,12519,2286,63,,
+Codex (code-davinci-002),JavaScript,161,200,200,32200,49.0,6.7,66.6,6.6,98.2,19.9,162,15776,582,51,13806.0,1823.0
+Code Llama 13B,Java,158,50,50,7900,37.5,6.5,55.9,7.3,88.0,38.6,3937,2964,950,49,,
+Code Llama 13B,JavaScript,161,50,50,8050,39.3,6.5,59.2,6.8,95.3,28.0,91,3161,379,57,4028.0,334.0
+StarCoder2 15B,Java,158,50,50,7900,39.6,6.2,61.8,7.0,90.3,29.1,3961,3125,765,49,,
+StarCoder2 15B,JavaScript,161,50,50,8050,44.8,6.6,63.1,6.9,98.2,28.0,28,3603,148,78,3714.0,479.0
+DeepSeek-Coder-V2 Lite,Java,158,50,50,7900,36.3,6.7,50.5,7.4,94.2,43.0,4526,2870,458,46,,
+DeepSeek-Coder-V2 Lite,JavaScript,161,50,50,8050,45.2,6.8,62.0,7.0,97.9,30.4,36,3642,173,44,3853.0,302.0
